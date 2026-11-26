@@ -2,5 +2,13 @@
 <update>
     <version>2.0.0.17</version>
     <zipurl>https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/latest/download/update.zip</zipurl>
-    <notes>NetNalbur v2.0.0.17 Test Guncellemesi (Indirme ve paket acma testi)</notes>
+    <notes>NetNalbur v2.0.0.17 Yenilikleri:
+
+* Cari ve Stok islemlerinde arsivlenen kayitlarin arama, secim ve onerilerde gorunmesi engellendi.
+* Arsivdeki cari veya stok girildiginde dogru arsiv uyarisi gosterilmesi saglandi.
+* Cari islem formundaki tum guvenlik ve mukerrerlik filtreleri stok islem formuna uyarlandi.
+* Personel odeme ve avans formunda personel ve sube secim pencereleri sadelestirildi.
+* Guncelleme altyapisi ucretsiz ve modern GitHub Releases sistemine tasindi.
+* Turkce karakterli klasor yollarinda yeniden baslatma destegi artirildi.
+* Performans ve sistem kararliligi iyilestirmeleri uygulandi.</notes>
 </update>
