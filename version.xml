@@ -1,12 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <update>
-    <version>2.0.0.18</version>
+    <version>2.0.0.19</version>
     <zipurl>https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/latest/download/update.zip</zipurl>
-    <notes>NetNalbur v2.0.0.18 Guncelleme Notlari:
+    <notes>NetNalbur v2.0.0.19 Guncelleme Paketi:
 
-* FrmAnaMenu'de Ilk Kurulum Sihirbazi butonuna ozel ikon eklendi.
-* Etiket Basim Sihirbazi butonuna hem siyah (koyu) hem de beyaz (acik) temalarla uyumlu dinamik ikon destegi getirildi.
-* NetNalbur Update uygulamasina ozel masaustu/gorev cubugu ikonu eklendi (kucultuldugunde simge gorunumu saglandi).
-* Guncelleme sonrasi Program Ekle/Kaldir listesinde surumun otomatik 2.0.0.18 olarak guncellenmesi saglandi.
-* Dosya yolu ve karakter uyumlulugu guclendirildi.</notes>
+* Sistem genelinde yeni ozellikler ve guncellemeler eklendi.
+* Performans, kararlilik ve arayuz iyilestirmeleri uygulandi.</notes>
 </update>
