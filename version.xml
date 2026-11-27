@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <update>
-    <version>2.0.0.21</version>
+    <version>2.0.0.22</version>
     <zipurl>https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/latest/download/update.zip</zipurl>
-    <notes>NetNalbur v2.0.0.21 Guncelleme Paketi:
+    <notes>NetNalbur v2.0.0.22 Guncelleme Paketi:
 
-* Klasik Arayuz Form Menuleri: Klasik modda acilan tum formlardaki sekmeli Ribbon menuleri, Stok formundaki gibi tek serit kompakt ve duyarli araca donusturuldu (Modern arayuz korundu, alttaki grid ve kontroller icin tam calisma alani saglandi).
-* Fis Islem Ekrani Tasarimi: Ust baslik panelindeki beyaz gorunum giderilerek koyu arduvaz kurumsal baslik uygulandi; alt odeme/eylem paneli ve istatistik seridi koyu renklerle uyumlu zumrut/yakut vurgulu modern tasarima kavusturuldu.
-* Mobil Arayuz Alacak &amp; PDF: Ana ekrandaki Toplam Alacak ve borclu sayisi artik yalnizca silinmemis, arsivlenmemis ve toptanci/tedarikci olmayan aktif borclu musterilere gore hesaplaniyor. Borclu musteriler ekrani, cariye gore filtreleme/siralama ve PDF goruntuleme/indirme eklendi.
-* Giris Ekrani (v20 ozellikleri dahil): 2027 yatay minimalist ve DevExpress tema uyumlu yeni giris ekrani, Ayarlar uzerinden Klasik/Modern secimi ve canli onizleme.</notes>
+* Form Basliklari Ikon Hizalama: Solda ikonu bulunan form basliklarinda (Personel Kartlari, Fisler, Cariler, Stok, Banka, Kasa, Belge ve yardimci formlar) baslik metninin ikonun uzerine binmesi giderildi; tum basliklar ikon ile uyumlu bosluklu hizalamaya kavusturuldu.
+* Fisler Alt Detay Paneli Tasarimi: Fisler ekranindaki alt detay paneli (Bagli Fisler, Odemeler, Satilan Urunler) sabit beyaz ust seritten arindirilip koyu ve acik temaya tam uyumlu modern sekme cubugu, secili fis ozeti ve dinamik kayit sayaci ile yenilendi.
+* Personel Kartlari Sadeleştirme: Personel Kartlari formunda ust/yan filtre kontrol paneli kaldirilarak daha genis ve temiz calisma alani saglandi.</notes>
 </update>
