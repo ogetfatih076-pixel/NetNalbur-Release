@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <update>
-    <version>2.0.0.23</version>
+    <version>2.0.0.24</version>
     <zipurl>https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/latest/download/update.zip</zipurl>
-    <notes>NetNalbur v2.0.0.23 Güncelleme Paketi:
+    <notes>NetNalbur v2.0.0.24 Güncelleme Paketi:
 
-* Depo Transferi &amp; Depo Hareketleri Düzeltmeleri: Depo bakiyesi hesaplamaları, transfer fişi giriş/çıkış kayıtları, hızlı stok sayım ve stok ekle/çıkart işlemleri Depo Hareketleri, Pivot Rapor ve Stok Miktarları raporlarıyla %100 tutarlı hale getirildi.
-* Stok Miktarları &amp; Eksi Stok Sıfırlama Sihirbazı: Depo filtresi ve "Sadece Eksi Stoklar" görünümü eklendi; araç çubuğu çakışmaları giderildi. Eksi stokları sıfırlama sihirbazında diğer depolardaki pozitif stoklar gösterilmeye başlandı, "Diğer Depodan Transferle Kapat" (otomatik Depo Transfer Fişi) seçeneği eklendi ve işlem anında canlı bakiye doğrulaması ile mükerrer/fazla giriş hatası önlendi.
-* Modern ERP Stok Hareketleri Ekranı: Stok kartından açılan Stok Hareket formundaki eski alt depo/genel stok gridleri kaldırılarak yerine 5'li ERP KPI şeridi, depo/dönem/hareket filtreleri, yürüyen bakiye (running balance), aylık giriş/çıkış &amp; fiyat geçmişi grafikleri, işlem türü dağılımı ve kâr/tüketim özet istatistikleri bulunan tam DevExpress koyu tema uyumlu ERP analiz ekranı tasarlandı.
-* Raporlar Formu Sol Akordiyon Menü Düzeni: Raporlar formundaki menü paneli sol tarafa alındı; kategori sayıları, hızlı tümünü aç/daralt kontrolü ve aramada eşleşen tüm kategorilerin otomatik açılmasıyla rapor bulma deneyimi yenilendi.
-* Stok ve Cari Kartlarında Akıllı Gezinme &amp; Tasarım: "Önceki" ve "Sonraki" butonlarındaki metin taşma ve hizalama sorunları giderildi; çifte bağlama (binding) hatası çözüldü ve artık kayıt üzerinde değişiklik yapılmışsa kaydedilip, değişiklik yoksa doğrudan sonraki/önceki kayda geçilmektedir.
-* Ana Menü Sekme Düzenlemesi: Klasik Ribbon arayüzde "Sistem ve Ayarlar" sekmesi 4 ferah gruba ayrıldı; Ajanda, SMS, Hatırlatmalar, Döviz Kurları, Döviz Yönetimi, Web Sitesi, Yardım, Hakkında ve Programı Kapat öğeleri yeni "Araçlar ve Yardım" sekmesine taşındı.</notes>
+* Veritabanı Sorgu Performans İyileştirmeleri: Açılış ve liste/rapor ekranlarındaki sorgu gecikmeleri giderildi. Veritabanı AUTO_CLOSE ayarı kapatıldı; Fisler, StokHareketleri ve Stoklar tablolarına covering performans indeksleri eklendi. StokHareketDAL ve StokDAL toplu fiş/stok sorguları optimize edildi, gereksiz disk log yazımı kaldırıldı.
+* Stok Hareketleri Formu (Akıllı ERP Özet İstatistikleri &amp; Görsel Analiz Merkezi): Stok hareketleri ile fiş/cari eşleşmesi gerçek FisKodu bağlantısı üzerinden yeniden kuruldu ve ağır resim BLOB yüklemesi kaldırıldı. Son Satış, Alım / Satış Tutarı ve Ortalama Fiyat / Kâr Marjı hesaplamaları düzeltildi. En Aktif Cari alanı artık yalnızca satış faturalarını (alış faturaları hariç, varsa satış iadeleri düşülerek) dikkate almakta ve ürünü en yüksek toplam adette alan müşteriyi adet bilgisiyle göstermektedir. Görsel Analiz Merkezi grafikleri gerçek tarih eksenine ve doğru işlem dağılımına güncellendi.
+* Test Depolarının Otomatik Temizlenmesi: Sürüm açılışında ve şema kontrolünde önceki test koşumlarından kalmış test depoları (kullanıcı verisi içermeyen TST* kayıtları) güvenli şekilde temizlenir.</notes>
 </update>
+
