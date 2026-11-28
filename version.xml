@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <update>
-    <version>2.0.0.22</version>
+    <version>2.0.0.23</version>
     <zipurl>https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/latest/download/update.zip</zipurl>
-    <notes>NetNalbur v2.0.0.22 Guncelleme Paketi:
+    <notes>NetNalbur v2.0.0.23 Güncelleme Paketi:
 
-* Form Basliklari Ikon Hizalama: Solda ikonu bulunan form basliklarinda (Personel Kartlari, Fisler, Cariler, Stok, Banka, Kasa, Belge ve yardimci formlar) baslik metninin ikonun uzerine binmesi giderildi; tum basliklar ikon ile uyumlu bosluklu hizalamaya kavusturuldu.
-* Fisler Alt Detay Paneli Tasarimi: Fisler ekranindaki alt detay paneli (Bagli Fisler, Odemeler, Satilan Urunler) sabit beyaz ust seritten arindirilip koyu ve acik temaya tam uyumlu modern sekme cubugu, secili fis ozeti ve dinamik kayit sayaci ile yenilendi.
-* Personel Kartlari Sadeleştirme: Personel Kartlari formunda ust/yan filtre kontrol paneli kaldirilarak daha genis ve temiz calisma alani saglandi.</notes>
+* Depo Transferi &amp; Depo Hareketleri Düzeltmeleri: Depo bakiyesi hesaplamaları, transfer fişi giriş/çıkış kayıtları, hızlı stok sayım ve stok ekle/çıkart işlemleri Depo Hareketleri, Pivot Rapor ve Stok Miktarları raporlarıyla %100 tutarlı hale getirildi.
+* Stok Miktarları &amp; Eksi Stok Sıfırlama Sihirbazı: Depo filtresi ve "Sadece Eksi Stoklar" görünümü eklendi; araç çubuğu çakışmaları giderildi. Eksi stokları sıfırlama sihirbazında diğer depolardaki pozitif stoklar gösterilmeye başlandı, "Diğer Depodan Transferle Kapat" (otomatik Depo Transfer Fişi) seçeneği eklendi ve işlem anında canlı bakiye doğrulaması ile mükerrer/fazla giriş hatası önlendi.
+* Modern ERP Stok Hareketleri Ekranı: Stok kartından açılan Stok Hareket formundaki eski alt depo/genel stok gridleri kaldırılarak yerine 5'li ERP KPI şeridi, depo/dönem/hareket filtreleri, yürüyen bakiye (running balance), aylık giriş/çıkış &amp; fiyat geçmişi grafikleri, işlem türü dağılımı ve kâr/tüketim özet istatistikleri bulunan tam DevExpress koyu tema uyumlu ERP analiz ekranı tasarlandı.
+* Raporlar Formu Sol Akordiyon Menü Düzeni: Raporlar formundaki menü paneli sol tarafa alındı; kategori sayıları, hızlı tümünü aç/daralt kontrolü ve aramada eşleşen tüm kategorilerin otomatik açılmasıyla rapor bulma deneyimi yenilendi.
+* Stok ve Cari Kartlarında Akıllı Gezinme &amp; Tasarım: "Önceki" ve "Sonraki" butonlarındaki metin taşma ve hizalama sorunları giderildi; çifte bağlama (binding) hatası çözüldü ve artık kayıt üzerinde değişiklik yapılmışsa kaydedilip, değişiklik yoksa doğrudan sonraki/önceki kayda geçilmektedir.
+* Ana Menü Sekme Düzenlemesi: Klasik Ribbon arayüzde "Sistem ve Ayarlar" sekmesi 4 ferah gruba ayrıldı; Ajanda, SMS, Hatırlatmalar, Döviz Kurları, Döviz Yönetimi, Web Sitesi, Yardım, Hakkında ve Programı Kapat öğeleri yeni "Araçlar ve Yardım" sekmesine taşındı.</notes>
 </update>
