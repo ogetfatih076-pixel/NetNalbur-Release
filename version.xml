@@ -2,10 +2,9 @@
 <update>
     <version>2.0.0.26</version>
     <zipurl>https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/latest/download/update.zip</zipurl>
-    <notes>NetNalbur v2.0.0.26 Güncelleme Paketi:
-
-* Veritabanı Sorgu Performans İyileştirmeleri: Açılış ve liste/rapor ekranlarındaki sorgu gecikmeleri giderildi. Veritabanı AUTO_CLOSE ayarı kapatıldı; Fisler, StokHareketleri ve Stoklar tablolarına covering performans indeksleri eklendi. StokHareketDAL ve StokDAL toplu fiş/stok sorguları optimize edildi, gereksiz disk log yazımı kaldırıldı.
-* Stok Hareketleri Formu (Akıllı ERP Özet İstatistikleri &amp; Görsel Analiz Merkezi): Stok hareketleri ile fiş/cari eşleşmesi gerçek FisKodu bağlantısı üzerinden yeniden kuruldu ve ağır resim BLOB yüklemesi kaldırıldı. Son Satış, Alım / Satış Tutarı ve Ortalama Fiyat / Kâr Marjı hesaplamaları düzeltildi. En Aktif Cari alanı artık yalnızca satış faturalarını (alış faturaları hariç, varsa satış iadeleri düşülerek) dikkate almakta ve ürünü en yüksek toplam adette alan müşteriyi adet bilgisiyle göstermektedir. Görsel Analiz Merkezi grafikleri gerçek tarih eksenine ve doğru işlem dağılımına güncellendi.
-* Test Depolarının Otomatik Temizlenmesi: Sürüm açılışında ve şema kontrolünde önceki test koşumlarından kalmış test depoları (kullanıcı verisi içermeyen TST* kayıtları) güvenli şekilde temizlenir.</notes>
+    <notes>Sürüm 2.0.0.26 Güncellemesi
+- Şirket/Ayarlar ekranında logo ve kaşe GDI+ hatası giderildi.
+- e-Fatura Yönetimi açılış hızı iyileştirildi.
+- Simülasyon para birimi (TRY/USD), GİB UBL-TR uyumluluğu ve Alış Faturası GİB gönderim engeli düzenlendi.
+- Güncelleyici (NetNalbur.Update) kilitli DevExpress DLL sorunlarına karşı güçlendirildi.</notes>
 </update>
-
