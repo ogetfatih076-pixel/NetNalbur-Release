@@ -1,0 +1,28 @@
+name: Publish NetNalbur Mobil Release
+
+on:
+  push:
+    tags:
+      - 'mobil-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "NetNalbur Mobil ${{ github.ref_name }}"
+          body: |
+            ### NetNalbur Mobil (${{ github.ref_name }})
+            - Yenilenen Material 3 (Zümrüt & Amber) mobil arayüz
+            - CameraX + ML Kit ile anlık barkod & QR okuyucu
+            - Stok, Cari, Hızlı Satış, Günlük Kasa ve Yedekleme modülleri
+            - GitHub Releases üzerinden uygulama içi otomatik güncelleme
+          files: |
+            NetNalburMobil-*.apk
+            mobil-version.json

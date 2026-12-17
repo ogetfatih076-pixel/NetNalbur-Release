@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "title": "NetNalbur Mobil v2.0.0",
+  "notes": "• Yenilenen Zümrüt & Amber Material 3 arayüz\n• CameraX + ML Kit ile anlık barkod/QR okuyucu\n• Hızlı Satış, Stok, Cari, Kasa ve Borçlu Müşteriler\n• GitHub Releases üzerinden otomatik uygulama içi güncelleme",
+  "apkUrl": "https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/download/mobil-v2.0.0/NetNalburMobil-v2.0.0.apk",
+  "releaseUrl": "https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/tag/mobil-v2.0.0"
+}
