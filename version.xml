@@ -1,5 +1,5 @@
 <update>
 <version>2.0.0.33</version>
 <zipurl>https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/latest/download/update.zip</zipurl>
-<notes>Sürüm 2.0.0.33 Güncellemesi - İkinci Monitör Müşteri Ekranı Yenilendi: Tüm ekran çözünürlüklerine uyumlu (responsive) modern POS müşteri ekranı tasarımı, odak (focus) çalmadan güncelleme ve anlık ürün vitrini eklendi. - Tek Monitörde Müşteri Ekranı Önizleme: Genel Ayarlar (Hızlı Satış & Kasa Tercihleri) ve Hızlı Satış Ayarları formlarına "Müşteri Ekranını Önizle" butonu eklendi.</notes>
+<notes>Sürüm 2.0.0.33 Güncellemesi - Ağ & Terminaller: Merkezi bilgisayar adlandırma, canlı çevrimiçi izleme, uzaktan komut/mesaj, terminal bazlı kasa/depo ataması ve Wi-Fi/DHCP otomatik sunucu keşfi eklendi. - Uzaktan Süper Admin Yönetimi: Supabase üzerinden uzaktan kullanıcı ekleme, yetki güncelleme ve kullanıcı listesi çekme eklendi. - Toplu Stok & Fiyat Senkronizasyonu: Toplu fiyat/stok güncellemelerinin FrontOffice ve tüm açık formlara anında yansıması sağlandı. - Yetki & Giriş Güvenliği: Eksik kullanıcı yetkileri tamamlandı; normal girişte Süper Admin gizlendi, Admin panelinde kolay giriş sağlandı. - Tasarım İyileştirmeleri: Mali Müşavir Aktarımı, Yeni Nesil ÖKC ve Terminal Yönetim ekranları DPI uyumlu hale getirildi.</notes>
 </update>
