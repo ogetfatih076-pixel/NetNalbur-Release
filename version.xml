@@ -1,5 +1,5 @@
 <update>
-<version>2.0.0.36</version>
+<version>2.0.0.37</version>
 <zipurl>https://github.com/ogetfatih076-pixel/NetNalbur-Release/releases/latest/download/update.zip</zipurl>
-<notes>Sürüm 2.0.0.36 Güncellemesi - Toptan Satış Faturası Fiyatlandırması: Fiş işlem, barkod okutma, hızlı arama ve Stok Detay girişinde toptan satış faturaları için Satış Fiyatı 3 (Toptan) varsayılan olarak baz alındı; boş veya 0 ise otomatik Satış Fiyatı 1'e düşmesi sağlandı. - Stok Seç Formu Güncellemesi: Satış ve sipariş modlarında Kredi Kartı Satış Fiyatı (SatisFiyati2) ve Toptan Satış Fiyatı (SatisFiyati3) sütunları başlıklarıyla görünür hale getirildi. - Stok Detay Formu İyileştirmesi: Kredi Kartı ve Toptan fiyatları görünür kılındı ve tek tıkla birim fiyata uygulanabilmesi sağlandı.</notes>
+<notes>Sürüm 2.0.0.37 Güncellemesi - Toptan Satış Faturası Fiyatlandırması: Fiş işlem, barkod okutma, hızlı arama ve Stok Detay girişinde toptan satış faturaları için Satış Fiyatı 3 (Toptan) varsayılan olarak baz alındı; boş veya 0 ise otomatik Satış Fiyatı 1'e düşmesi sağlandı. - Stok Seç Formu Güncellemesi: Satış ve sipariş modlarında Kredi Kartı Satış Fiyatı (SatisFiyati2) ve Toptan Satış Fiyatı (SatisFiyati3) sütunları başlıklarıyla görünür hale getirildi. - Stok Detay Formu İyileştirmesi: Kredi Kartı ve Toptan fiyatları görünür kılındı ve tek tıkla birim fiyata uygulanabilmesi sağlandı.</notes>
 </update>
